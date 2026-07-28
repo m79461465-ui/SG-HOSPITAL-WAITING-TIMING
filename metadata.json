@@ -1,0 +1,6 @@
+{
+  "name": "Singapore Hospital Wait Times",
+  "description": "Accurate real-time A&E waiting times, bed occupancy, and smart triage guidance across Singapore public hospitals.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
